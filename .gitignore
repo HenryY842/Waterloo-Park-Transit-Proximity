@@ -1,0 +1,33 @@
+# Raw GTFS downloads; processed GeoPackages are published.
+/data/GTFS/*.txt
+/data/GTFS/*.zip
+# Original copies may remain locked by an open QGIS session.
+/data+processed/
+
+# QGIS backups, autosaves and transient database files.
+*.qgz~
+*.qgs~
+*.qgz.*~
+*.qgs.*~
+*.qgs.bak
+*.qgz.bak
+*.bak
+*.autosave
+*.qgd
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+
+# Local verification files and operating-system/editor artifacts.
+/.prepublish/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+/maps/*.aux.xml
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
